@@ -94,7 +94,7 @@
 | AWSEC2SpotFleetServiceRolePolicy | /aws-service-role/ | [v4](./policies/AWSEC2SpotFleetServiceRolePolicy.json) |
 | AWSEC2SpotServiceRolePolicy | /aws-service-role/ | [v4](./policies/AWSEC2SpotServiceRolePolicy.json) |
 | AWSEC2SqlHaServiceRolePolicy | /aws-service-role/ | [v1](./policies/AWSEC2SqlHaServiceRolePolicy.json) |
-| AWSECRPullThroughCache_ServiceRolePolicy | /aws-service-role/ | [v4](./policies/AWSECRPullThroughCache_ServiceRolePolicy.json) |
+| AWSECRPullThroughCache_ServiceRolePolicy | /aws-service-role/ | [v5](./policies/AWSECRPullThroughCache_ServiceRolePolicy.json) |
 | AWSElasticBeanstalkMaintenance | /aws-service-role/ | [v3](./policies/AWSElasticBeanstalkMaintenance.json) |
 | AWSElasticBeanstalkManagedUpdatesServiceRolePolicy | /aws-service-role/ | [v10](./policies/AWSElasticBeanstalkManagedUpdatesServiceRolePolicy.json) |
 | AWSElasticBeanstalkServiceRolePolicy | /aws-service-role/ | [v9](./policies/AWSElasticBeanstalkServiceRolePolicy.json) |
@@ -345,7 +345,7 @@
 | ConfigConformsServiceRolePolicy | /aws-service-role/ | [v6](./policies/ConfigConformsServiceRolePolicy.json) |
 | ContinuumThreatsServiceRolePolicy | /aws-service-role/ | [v1](./policies/ContinuumThreatsServiceRolePolicy.json) |
 | CostOptimizationHubServiceRolePolicy | /aws-service-role/ | [v3](./policies/CostOptimizationHubServiceRolePolicy.json) |
-| CustomerProfilesServiceLinkedRolePolicy | /aws-service-role/ | [v3](./policies/CustomerProfilesServiceLinkedRolePolicy.json) |
+| CustomerProfilesServiceLinkedRolePolicy | /aws-service-role/ | [v4](./policies/CustomerProfilesServiceLinkedRolePolicy.json) |
 | DAXServiceRolePolicy | /aws-service-role/ | [v1](./policies/DAXServiceRolePolicy.json) |
 | DeclarativePoliciesEC2Report | /aws-service-role/ | [v2](./policies/DeclarativePoliciesEC2Report.json) |
 | DynamoDBCloudWatchContributorInsightsServiceRolePolicy | /aws-service-role/ | [v1](./policies/DynamoDBCloudWatchContributorInsightsServiceRolePolicy.json) |
@@ -392,6 +392,7 @@
 | Route53ResolverServiceRolePolicy | /aws-service-role/ | [v1](./policies/Route53ResolverServiceRolePolicy.json) |
 | S3StorageLensServiceRolePolicy | /aws-service-role/ | [v1](./policies/S3StorageLensServiceRolePolicy.json) |
 | SMSVoiceServiceRolePolicy | /aws-service-role/ | [v1](./policies/SMSVoiceServiceRolePolicy.json) |
+| SSEConnectServiceRolePolicy | /aws-service-role/ | [v1](./policies/SSEConnectServiceRolePolicy.json) |
 | SSMQuickSetupRolePolicy | /aws-service-role/ | [v3](./policies/SSMQuickSetupRolePolicy.json) |
 | SecurityLakeResourceManagementServiceRolePolicy | /aws-service-role/ | [v7](./policies/SecurityLakeResourceManagementServiceRolePolicy.json) |
 | SecurityLakeServiceLinkedRole | /aws-service-role/ | [v4](./policies/SecurityLakeServiceLinkedRole.json) |
@@ -507,6 +508,8 @@
 | AWSBugBustPlayerAccess | / | [v1](./policies/AWSBugBustPlayerAccess.json) |
 | AWSCODAPermissionsBoundary | / | [v1](./policies/AWSCODAPermissionsBoundary.json) |
 | AWSCertificateManagerFullAccess | / | [v2](./policies/AWSCertificateManagerFullAccess.json) |
+| AWSCertificateManagerInventoryFullAccess | / | [v1](./policies/AWSCertificateManagerInventoryFullAccess.json) |
+| AWSCertificateManagerInventoryReadOnlyAccess | / | [v1](./policies/AWSCertificateManagerInventoryReadOnlyAccess.json) |
 | AWSCertificateManagerPrivateCAAuditor | / | [v4](./policies/AWSCertificateManagerPrivateCAAuditor.json) |
 | AWSCertificateManagerPrivateCAFullAccess | / | [v1](./policies/AWSCertificateManagerPrivateCAFullAccess.json) |
 | AWSCertificateManagerPrivateCAPrivilegedUser | / | [v4](./policies/AWSCertificateManagerPrivateCAPrivilegedUser.json) |
@@ -671,7 +674,7 @@
 | AWSFaultInjectionSimulatorRDSAccess | /service-role/ | [v5](./policies/AWSFaultInjectionSimulatorRDSAccess.json) |
 | AWSFaultInjectionSimulatorSSMAccess | /service-role/ | [v8](./policies/AWSFaultInjectionSimulatorSSMAccess.json) |
 | AWSForWordPressPluginPolicy | / | [v3](./policies/AWSForWordPressPluginPolicy.json) |
-| AWSGlueConsoleFullAccess | / | [v15](./policies/AWSGlueConsoleFullAccess.json) |
+| AWSGlueConsoleFullAccess | / | [v16](./policies/AWSGlueConsoleFullAccess.json) |
 | AWSGlueConsoleSageMakerNotebookFullAccess | / | [v4](./policies/AWSGlueConsoleSageMakerNotebookFullAccess.json) |
 | AWSGlueDataBrewServiceRole | /service-role/ | [v4](./policies/AWSGlueDataBrewServiceRole.json) |
 | AWSGlueSchemaRegistryFullAccess | / | [v1](./policies/AWSGlueSchemaRegistryFullAccess.json) |
@@ -1136,6 +1139,9 @@
 | AmazonElasticFileSystemClientFullAccess | / | [v1](./policies/AmazonElasticFileSystemClientFullAccess.json) |
 | AmazonElasticFileSystemClientReadOnlyAccess | / | [v1](./policies/AmazonElasticFileSystemClientReadOnlyAccess.json) |
 | AmazonElasticFileSystemClientReadWriteAccess | / | [v1](./policies/AmazonElasticFileSystemClientReadWriteAccess.json) |
+| AmazonElasticFileSystemEndpointClientFullAccess | / | [v1](./policies/AmazonElasticFileSystemEndpointClientFullAccess.json) |
+| AmazonElasticFileSystemEndpointClientReadOnlyAccess | / | [v1](./policies/AmazonElasticFileSystemEndpointClientReadOnlyAccess.json) |
+| AmazonElasticFileSystemEndpointClientReadWriteAccess | / | [v1](./policies/AmazonElasticFileSystemEndpointClientReadWriteAccess.json) |
 | AmazonElasticFileSystemFullAccess | / | [v10](./policies/AmazonElasticFileSystemFullAccess.json) |
 | AmazonElasticFileSystemReadOnlyAccess | / | [v9](./policies/AmazonElasticFileSystemReadOnlyAccess.json) |
 | AmazonElasticFileSystemsUtils | / | [v2](./policies/AmazonElasticFileSystemsUtils.json) |
@@ -1322,6 +1328,9 @@
 | AmazonS3FilesClientFullAccess | / | [v1](./policies/AmazonS3FilesClientFullAccess.json) |
 | AmazonS3FilesClientReadOnlyAccess | / | [v1](./policies/AmazonS3FilesClientReadOnlyAccess.json) |
 | AmazonS3FilesClientReadWriteAccess | / | [v1](./policies/AmazonS3FilesClientReadWriteAccess.json) |
+| AmazonS3FilesEndpointClientFullAccess | / | [v1](./policies/AmazonS3FilesEndpointClientFullAccess.json) |
+| AmazonS3FilesEndpointClientReadOnlyAccess | / | [v1](./policies/AmazonS3FilesEndpointClientReadOnlyAccess.json) |
+| AmazonS3FilesEndpointClientReadWriteAccess | / | [v1](./policies/AmazonS3FilesEndpointClientReadWriteAccess.json) |
 | AmazonS3FilesFullAccess | / | [v1](./policies/AmazonS3FilesFullAccess.json) |
 | AmazonS3FilesReadOnlyAccess | / | [v1](./policies/AmazonS3FilesReadOnlyAccess.json) |
 | AmazonS3FullAccess | / | [v2](./policies/AmazonS3FullAccess.json) |
@@ -1549,6 +1558,7 @@
 | IAMAccessAnalyzerReadOnlyAccess | / | [v4](./policies/IAMAccessAnalyzerReadOnlyAccess.json) |
 | IAMAuditRootUserCredentials | /root-task/ | [v1](./policies/IAMAuditRootUserCredentials.json) |
 | IAMCreateRootUserPassword | /root-task/ | [v1](./policies/IAMCreateRootUserPassword.json) |
+| IAMCredentialBrokerFullAccess | / | [v1](./policies/IAMCredentialBrokerFullAccess.json) |
 | IAMDeleteRootUserCredentials | /root-task/ | [v1](./policies/IAMDeleteRootUserCredentials.json) |
 | IAMFullAccess | / | [v2](./policies/IAMFullAccess.json) |
 | IAMReadOnlyAccess | / | [v4](./policies/IAMReadOnlyAccess.json) |
