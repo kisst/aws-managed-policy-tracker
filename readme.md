@@ -183,7 +183,7 @@
 | AWSServiceCatalogAppRegistryServiceRolePolicy | /aws-service-role/ | [v4](./policies/AWSServiceCatalogAppRegistryServiceRolePolicy.json) |
 | AWSServiceCatalogOrgsDataSyncServiceRolePolicy | /aws-service-role/ | [v2](./policies/AWSServiceCatalogOrgsDataSyncServiceRolePolicy.json) |
 | AWSServiceCatalogSyncServiceRolePolicy | /aws-service-role/ | [v2](./policies/AWSServiceCatalogSyncServiceRolePolicy.json) |
-| AWSServiceRoleForAIDevOpsPolicy | /aws-service-role/ | [v3](./policies/AWSServiceRoleForAIDevOpsPolicy.json) |
+| AWSServiceRoleForAIDevOpsPolicy | /aws-service-role/ | [v4](./policies/AWSServiceRoleForAIDevOpsPolicy.json) |
 | AWSServiceRoleForAWSTransform | /aws-service-role/ | [v12](./policies/AWSServiceRoleForAWSTransform.json) |
 | AWSServiceRoleForAWSTransformCustom | /aws-service-role/ | [v3](./policies/AWSServiceRoleForAWSTransformCustom.json) |
 | AWSServiceRoleForAmazonEKSNodegroup | /aws-service-role/ | [v11](./policies/AWSServiceRoleForAmazonEKSNodegroup.json) |
@@ -408,8 +408,8 @@
 
 | Policy Name | Path | Version |
 | --- | --- | --- |
-| AIDevOpsAgentAccessPolicy | / | [v16](./policies/AIDevOpsAgentAccessPolicy.json) |
-| AIDevOpsAgentActionsPolicy | / | [v2](./policies/AIDevOpsAgentActionsPolicy.json) |
+| AIDevOpsAgentAccessPolicy | / | [v17](./policies/AIDevOpsAgentAccessPolicy.json) |
+| AIDevOpsAgentActionsPolicy | / | [v3](./policies/AIDevOpsAgentActionsPolicy.json) |
 | AIDevOpsAgentFullAccess | / | [v7](./policies/AIDevOpsAgentFullAccess.json) |
 | AIDevOpsAgentReadOnlyAccess | / | [v2](./policies/AIDevOpsAgentReadOnlyAccess.json) |
 | AIDevOpsChannelAccessPolicy | /service-role/ | [v2](./policies/AIDevOpsChannelAccessPolicy.json) |
@@ -962,8 +962,8 @@
 | AWSVendorInsightsVendorReadOnly | / | [v2](./policies/AWSVendorInsightsVendorReadOnly.json) |
 | AWSWAFConsoleFullAccess | / | [v23](./policies/AWSWAFConsoleFullAccess.json) |
 | AWSWAFConsoleReadOnlyAccess | / | [v22](./policies/AWSWAFConsoleReadOnlyAccess.json) |
-| AWSWAFFullAccess | / | [v18](./policies/AWSWAFFullAccess.json) |
-| AWSWAFReadOnlyAccess | / | [v13](./policies/AWSWAFReadOnlyAccess.json) |
+| AWSWAFFullAccess | / | [v19](./policies/AWSWAFFullAccess.json) |
+| AWSWAFReadOnlyAccess | / | [v14](./policies/AWSWAFReadOnlyAccess.json) |
 | AWSWickrFullAccess | / | [v1](./policies/AWSWickrFullAccess.json) |
 | AWSXRayAPIKeyAccess | / | [v1](./policies/AWSXRayAPIKeyAccess.json) |
 | AWSXRayDaemonWriteAccess | / | [v2](./policies/AWSXRayDaemonWriteAccess.json) |
