@@ -109,7 +109,7 @@
 | AWSHealthImagingServiceRolePolicy | /aws-service-role/ | [v1](./policies/AWSHealthImagingServiceRolePolicy.json) |
 | AWSHealthOmicsServiceLinkedRolePolicy | /aws-service-role/ | [v1](./policies/AWSHealthOmicsServiceLinkedRolePolicy.json) |
 | AWSHealth_EventProcessorServiceRolePolicy | /aws-service-role/ | [v1](./policies/AWSHealth_EventProcessorServiceRolePolicy.json) |
-| AWSIAMRoleManagerServiceRolePolicy | /aws-service-role/ | [v2](./policies/AWSIAMRoleManagerServiceRolePolicy.json) |
+| AWSIAMRoleManagerServiceRolePolicy | /aws-service-role/ | [v3](./policies/AWSIAMRoleManagerServiceRolePolicy.json) |
 | AWSIPAMOutboundServiceRolePolicy | /aws-service-role/ | [v1](./policies/AWSIPAMOutboundServiceRolePolicy.json) |
 | AWSIPAMServiceRolePolicy | /aws-service-role/ | [v14](./policies/AWSIPAMServiceRolePolicy.json) |
 | AWSIQContractServiceRolePolicy | /aws-service-role/ | [v1](./policies/AWSIQContractServiceRolePolicy.json) |
@@ -767,14 +767,14 @@
 | AWSManagedSignUpAdminAccess | /service-role/ | [v1](./policies/AWSManagedSignUpAdminAccess.json) |
 | AWSManagementConsoleBasicUserAccess | / | [v7](./policies/AWSManagementConsoleBasicUserAccess.json) |
 | AWSMarketplaceAmiIngestion | / | [v1](./policies/AWSMarketplaceAmiIngestion.json) |
-| AWSMarketplaceDiscoveryFullAccess | / | [v1](./policies/AWSMarketplaceDiscoveryFullAccess.json) |
+| AWSMarketplaceDiscoveryFullAccess | / | [v2](./policies/AWSMarketplaceDiscoveryFullAccess.json) |
 | AWSMarketplaceFullAccess | / | [v9](./policies/AWSMarketplaceFullAccess.json) |
 | AWSMarketplaceGetEntitlements | / | [v2](./policies/AWSMarketplaceGetEntitlements.json) |
-| AWSMarketplaceManageSubscriptions | / | [v10](./policies/AWSMarketplaceManageSubscriptions.json) |
+| AWSMarketplaceManageSubscriptions | / | [v11](./policies/AWSMarketplaceManageSubscriptions.json) |
 | AWSMarketplaceMeteringFullAccess | / | [v1](./policies/AWSMarketplaceMeteringFullAccess.json) |
 | AWSMarketplaceMeteringRegisterUsage | / | [v1](./policies/AWSMarketplaceMeteringRegisterUsage.json) |
 | AWSMarketplaceProcurementSystemAdminFullAccess | / | [v2](./policies/AWSMarketplaceProcurementSystemAdminFullAccess.json) |
-| AWSMarketplaceRead-only | / | [v14](./policies/AWSMarketplaceRead-only.json) |
+| AWSMarketplaceRead-only | / | [v15](./policies/AWSMarketplaceRead-only.json) |
 | AWSMarketplaceSellerFullAccess | / | [v39](./policies/AWSMarketplaceSellerFullAccess.json) |
 | AWSMarketplaceSellerOfferManagement | / | [v5](./policies/AWSMarketplaceSellerOfferManagement.json) |
 | AWSMarketplaceSellerProductsFullAccess | / | [v18](./policies/AWSMarketplaceSellerProductsFullAccess.json) |
