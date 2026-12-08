@@ -91,6 +91,7 @@
 | AWSEC2CapacityManagerServiceRolePolicy | /aws-service-role/ | [v1](./policies/AWSEC2CapacityManagerServiceRolePolicy.json) |
 | AWSEC2CapacityReservationFleetRolePolicy | /aws-service-role/ | [v2](./policies/AWSEC2CapacityReservationFleetRolePolicy.json) |
 | AWSEC2FleetServiceRolePolicy | /aws-service-role/ | [v3](./policies/AWSEC2FleetServiceRolePolicy.json) |
+| AWSEC2OrganizationsServiceRolePolicy | /aws-service-role/ | [v1](./policies/AWSEC2OrganizationsServiceRolePolicy.json) |
 | AWSEC2SpotFleetServiceRolePolicy | /aws-service-role/ | [v4](./policies/AWSEC2SpotFleetServiceRolePolicy.json) |
 | AWSEC2SpotServiceRolePolicy | /aws-service-role/ | [v4](./policies/AWSEC2SpotServiceRolePolicy.json) |
 | AWSEC2SqlHaServiceRolePolicy | /aws-service-role/ | [v1](./policies/AWSEC2SqlHaServiceRolePolicy.json) |
@@ -249,7 +250,7 @@
 | AmazonCognitoIdpServiceRolePolicy | /aws-service-role/ | [v2](./policies/AmazonCognitoIdpServiceRolePolicy.json) |
 | AmazonConnectCampaignsServiceLinkedRolePolicy | /aws-service-role/ | [v6](./policies/AmazonConnectCampaignsServiceLinkedRolePolicy.json) |
 | AmazonConnectServiceLinkedRolePolicy | /aws-service-role/ | [v57](./policies/AmazonConnectServiceLinkedRolePolicy.json) |
-| AmazonConnectSynchronizationServiceRolePolicy | /aws-service-role/ | [v8](./policies/AmazonConnectSynchronizationServiceRolePolicy.json) |
+| AmazonConnectSynchronizationServiceRolePolicy | /aws-service-role/ | [v9](./policies/AmazonConnectSynchronizationServiceRolePolicy.json) |
 | AmazonDetectiveServiceLinkedRolePolicy | /aws-service-role/ | [v1](./policies/AmazonDetectiveServiceLinkedRolePolicy.json) |
 | AmazonDevOpsGuruServiceRolePolicy | /aws-service-role/ | [v9](./policies/AmazonDevOpsGuruServiceRolePolicy.json) |
 | AmazonDocDB-ElasticServiceRolePolicy | /aws-service-role/ | [v1](./policies/AmazonDocDB-ElasticServiceRolePolicy.json) |
@@ -335,7 +336,7 @@
 | CloudWatch-CrossAccountAccess | /aws-service-role/ | [v1](./policies/CloudWatch-CrossAccountAccess.json) |
 | CloudWatchApplicationSignalsServiceRolePolicy | /aws-service-role/ | [v11](./policies/CloudWatchApplicationSignalsServiceRolePolicy.json) |
 | CloudWatchEventsServiceRolePolicy | /aws-service-role/ | [v1](./policies/CloudWatchEventsServiceRolePolicy.json) |
-| CloudWatchInternetMonitorServiceRolePolicy | /aws-service-role/ | [v2](./policies/CloudWatchInternetMonitorServiceRolePolicy.json) |
+| CloudWatchInternetMonitorServiceRolePolicy | /aws-service-role/ | [v3](./policies/CloudWatchInternetMonitorServiceRolePolicy.json) |
 | CloudWatchNetworkFlowMonitorServiceRolePolicy | /aws-service-role/ | [v6](./policies/CloudWatchNetworkFlowMonitorServiceRolePolicy.json) |
 | CloudWatchNetworkFlowMonitorTopologyServiceRolePolicy | /aws-service-role/ | [v10](./policies/CloudWatchNetworkFlowMonitorTopologyServiceRolePolicy.json) |
 | CloudWatchNetworkMonitorServiceRolePolicy | /aws-service-role/ | [v4](./policies/CloudWatchNetworkMonitorServiceRolePolicy.json) |
@@ -435,7 +436,7 @@
 | AWSAccountActivityAccess | / | [v3](./policies/AWSAccountActivityAccess.json) |
 | AWSAccountManagementFullAccess | / | [v1](./policies/AWSAccountManagementFullAccess.json) |
 | AWSAccountManagementReadOnlyAccess | / | [v1](./policies/AWSAccountManagementReadOnlyAccess.json) |
-| AWSAccountSettingsManagementRole | / | [v12](./policies/AWSAccountSettingsManagementRole.json) |
+| AWSAccountSettingsManagementRole | / | [v13](./policies/AWSAccountSettingsManagementRole.json) |
 | AWSAccountUsageReportAccess | / | [v1](./policies/AWSAccountUsageReportAccess.json) |
 | AWSAgentlessDiscoveryService | / | [v2](./policies/AWSAgentlessDiscoveryService.json) |
 | AWSAppFabricFullAccess | / | [v1](./policies/AWSAppFabricFullAccess.json) |
@@ -461,7 +462,7 @@
 | AWSApplicationMigrationEC2Access | / | [v10](./policies/AWSApplicationMigrationEC2Access.json) |
 | AWSApplicationMigrationFSxProxyPolicy | /service-role/ | [v3](./policies/AWSApplicationMigrationFSxProxyPolicy.json) |
 | AWSApplicationMigrationFSxProxyVPCPolicy | /service-role/ | [v1](./policies/AWSApplicationMigrationFSxProxyVPCPolicy.json) |
-| AWSApplicationMigrationFullAccess | / | [v15](./policies/AWSApplicationMigrationFullAccess.json) |
+| AWSApplicationMigrationFullAccess | / | [v16](./policies/AWSApplicationMigrationFullAccess.json) |
 | AWSApplicationMigrationMGHAccess | /service-role/ | [v1](./policies/AWSApplicationMigrationMGHAccess.json) |
 | AWSApplicationMigrationNetworkMigrationCustomResource | / | [v3](./policies/AWSApplicationMigrationNetworkMigrationCustomResource.json) |
 | AWSApplicationMigrationNetworkMigrationMultiAccount | / | [v8](./policies/AWSApplicationMigrationNetworkMigrationMultiAccount.json) |
@@ -758,7 +759,7 @@
 | AWSMCPSignInOAuthAccessPolicy | / | [v1](./policies/AWSMCPSignInOAuthAccessPolicy.json) |
 | AWSMSKReplicatorExecutionRole | /service-role/ | [v2](./policies/AWSMSKReplicatorExecutionRole.json) |
 | AWSManagedAccountManagementAccess | / | [v2](./policies/AWSManagedAccountManagementAccess.json) |
-| AWSManagedAccountUserEntitlementAccess | / | [v1](./policies/AWSManagedAccountUserEntitlementAccess.json) |
+| AWSManagedAccountUserEntitlementAccess | / | [v2](./policies/AWSManagedAccountUserEntitlementAccess.json) |
 | AWSManagedAdvancedFeaturesActivationAccess | / | [v1](./policies/AWSManagedAdvancedFeaturesActivationAccess.json) |
 | AWSManagedBudgetsSpendLimitManagementAccess | / | [v2](./policies/AWSManagedBudgetsSpendLimitManagementAccess.json) |
 | AWSManagedControlPolicyManagementAccess | / | [v1](./policies/AWSManagedControlPolicyManagementAccess.json) |
@@ -842,7 +843,7 @@
 | AWSQuickSetupDistributorPermissionsBoundary | / | [v1](./policies/AWSQuickSetupDistributorPermissionsBoundary.json) |
 | AWSQuickSetupEnableAREXExecutionPolicy | / | [v2](./policies/AWSQuickSetupEnableAREXExecutionPolicy.json) |
 | AWSQuickSetupEnableDHMCExecutionPolicy | / | [v2](./policies/AWSQuickSetupEnableDHMCExecutionPolicy.json) |
-| AWSQuickSetupJITNADeploymentRolePolicy | / | [v4](./policies/AWSQuickSetupJITNADeploymentRolePolicy.json) |
+| AWSQuickSetupJITNADeploymentRolePolicy | / | [v5](./policies/AWSQuickSetupJITNADeploymentRolePolicy.json) |
 | AWSQuickSetupManageJITNAResourcesExecutionPolicy | / | [v7](./policies/AWSQuickSetupManageJITNAResourcesExecutionPolicy.json) |
 | AWSQuickSetupManagedInstanceProfileExecutionPolicy | / | [v10](./policies/AWSQuickSetupManagedInstanceProfileExecutionPolicy.json) |
 | AWSQuickSetupPatchPolicyBaselineAccess | / | [v1](./policies/AWSQuickSetupPatchPolicyBaselineAccess.json) |
@@ -1490,7 +1491,7 @@
 | CloudWatchAutomaticDashboardsAccess | / | [v5](./policies/CloudWatchAutomaticDashboardsAccess.json) |
 | CloudWatchCrossAccountSharingConfiguration | / | [v1](./policies/CloudWatchCrossAccountSharingConfiguration.json) |
 | CloudWatchEventsBuiltInTargetExecutionAccess | /service-role/ | [v1](./policies/CloudWatchEventsBuiltInTargetExecutionAccess.json) |
-| CloudWatchEventsFullAccess | / | [v5](./policies/CloudWatchEventsFullAccess.json) |
+| CloudWatchEventsFullAccess | / | [v6](./policies/CloudWatchEventsFullAccess.json) |
 | CloudWatchEventsInvocationAccess | /service-role/ | [v1](./policies/CloudWatchEventsInvocationAccess.json) |
 | CloudWatchEventsReadOnlyAccess | / | [v4](./policies/CloudWatchEventsReadOnlyAccess.json) |
 | CloudWatchFullAccess | / | [v4](./policies/CloudWatchFullAccess.json) |
@@ -1521,7 +1522,7 @@
 | ComprehendFullAccess | / | [v2](./policies/ComprehendFullAccess.json) |
 | ComprehendMedicalFullAccess | / | [v1](./policies/ComprehendMedicalFullAccess.json) |
 | ComprehendReadOnly | / | [v11](./policies/ComprehendReadOnly.json) |
-| ComputeOptimizerReadOnlyAccess | / | [v9](./policies/ComputeOptimizerReadOnlyAccess.json) |
+| ComputeOptimizerReadOnlyAccess | / | [v10](./policies/ComputeOptimizerReadOnlyAccess.json) |
 | ConnectCampaignsInternalReserveRolePolicy | /service-role/ | [v1](./policies/ConnectCampaignsInternalReserveRolePolicy.json) |
 | ConsoleFullAccessFromVercel | / | [v5](./policies/ConsoleFullAccessFromVercel.json) |
 | ConsoleViewOnlyAccessFromVercel | / | [v6](./policies/ConsoleViewOnlyAccessFromVercel.json) |
