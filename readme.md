@@ -296,7 +296,7 @@
 | AmazonRDSBetaServiceRolePolicy | /aws-service-role/ | [v9](./policies/AmazonRDSBetaServiceRolePolicy.json) |
 | AmazonRDSCustomPreviewServiceRolePolicy | /aws-service-role/ | [v15](./policies/AmazonRDSCustomPreviewServiceRolePolicy.json) |
 | AmazonRDSCustomServiceRolePolicy | /aws-service-role/ | [v19](./policies/AmazonRDSCustomServiceRolePolicy.json) |
-| AmazonRDSPreviewServiceRolePolicy | /aws-service-role/ | [v9](./policies/AmazonRDSPreviewServiceRolePolicy.json) |
+| AmazonRDSPreviewServiceRolePolicy | /aws-service-role/ | [v10](./policies/AmazonRDSPreviewServiceRolePolicy.json) |
 | AmazonRDSServiceRolePolicy | /aws-service-role/ | [v14](./policies/AmazonRDSServiceRolePolicy.json) |
 | AmazonRedshiftServiceLinkedRolePolicy | /aws-service-role/ | [v16](./policies/AmazonRedshiftServiceLinkedRolePolicy.json) |
 | AmazonSESServiceRolePolicy | /aws-service-role/ | [v1](./policies/AmazonSESServiceRolePolicy.json) |
@@ -674,6 +674,7 @@
 | AWSFaultInjectionSimulatorRDSAccess | /service-role/ | [v5](./policies/AWSFaultInjectionSimulatorRDSAccess.json) |
 | AWSFaultInjectionSimulatorSSMAccess | /service-role/ | [v8](./policies/AWSFaultInjectionSimulatorSSMAccess.json) |
 | AWSForWordPressPluginPolicy | / | [v3](./policies/AWSForWordPressPluginPolicy.json) |
+| AWSGlueCatalogSyncServiceRole | /service-role/ | [v1](./policies/AWSGlueCatalogSyncServiceRole.json) |
 | AWSGlueConsoleFullAccess | / | [v16](./policies/AWSGlueConsoleFullAccess.json) |
 | AWSGlueConsoleSageMakerNotebookFullAccess | / | [v4](./policies/AWSGlueConsoleSageMakerNotebookFullAccess.json) |
 | AWSGlueDataBrewServiceRole | /service-role/ | [v4](./policies/AWSGlueDataBrewServiceRole.json) |
@@ -820,6 +821,7 @@
 | AWSPartnerProServeToolsFullAccess | / | [v1](./policies/AWSPartnerProServeToolsFullAccess.json) |
 | AWSPartnerProServeToolsIndividualContributor | / | [v1](./policies/AWSPartnerProServeToolsIndividualContributor.json) |
 | AWSPartnerProServeToolsOrganizationReaderIndividualContributor | / | [v1](./policies/AWSPartnerProServeToolsOrganizationReaderIndividualContributor.json) |
+| AWSPaymentsManagerServiceRolePolicy | /service-role/ | [v1](./policies/AWSPaymentsManagerServiceRolePolicy.json) |
 | AWSPriceListServiceFullAccess | / | [v2](./policies/AWSPriceListServiceFullAccess.json) |
 | AWSPrivateCAAuditor | / | [v2](./policies/AWSPrivateCAAuditor.json) |
 | AWSPrivateCAConnectorForKubernetesPolicy | / | [v3](./policies/AWSPrivateCAConnectorForKubernetesPolicy.json) |
@@ -1284,7 +1286,7 @@
 | AmazonRDSCustomInstanceProfileRolePolicy | / | [v4](./policies/AmazonRDSCustomInstanceProfileRolePolicy.json) |
 | AmazonRDSDataFullAccess | / | [v3](./policies/AmazonRDSDataFullAccess.json) |
 | AmazonRDSDirectoryServiceAccess | /service-role/ | [v2](./policies/AmazonRDSDirectoryServiceAccess.json) |
-| AmazonRDSEnhancedMonitoringRole | /service-role/ | [v1](./policies/AmazonRDSEnhancedMonitoringRole.json) |
+| AmazonRDSEnhancedMonitoringRole | /service-role/ | [v2](./policies/AmazonRDSEnhancedMonitoringRole.json) |
 | AmazonRDSFullAccess | / | [v14](./policies/AmazonRDSFullAccess.json) |
 | AmazonRDSPerformanceInsightsFullAccess | / | [v6](./policies/AmazonRDSPerformanceInsightsFullAccess.json) |
 | AmazonRDSPerformanceInsightsReadOnly | / | [v7](./policies/AmazonRDSPerformanceInsightsReadOnly.json) |
@@ -1578,7 +1580,7 @@
 | OAMFullAccess | / | [v1](./policies/OAMFullAccess.json) |
 | OAMReadOnlyAccess | / | [v1](./policies/OAMReadOnlyAccess.json) |
 | PartnerCentralAccountManagementUserRoleAssociation | / | [v2](./policies/PartnerCentralAccountManagementUserRoleAssociation.json) |
-| PartnerCentralIncentiveBenefitManagement | / | [v6](./policies/PartnerCentralIncentiveBenefitManagement.json) |
+| PartnerCentralIncentiveBenefitManagement | / | [v7](./policies/PartnerCentralIncentiveBenefitManagement.json) |
 | PowerUserAccess | / | [v12](./policies/PowerUserAccess.json) |
 | PricingPlanManagerFullAccess | / | [v1](./policies/PricingPlanManagerFullAccess.json) |
 | PricingPlanManagerReadonlyAccess | / | [v1](./policies/PricingPlanManagerReadonlyAccess.json) |
