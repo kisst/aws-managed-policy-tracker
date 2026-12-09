@@ -10,7 +10,7 @@
 | AmazonODBExascaleStorageVaultAdmin | /job-function/ | [v1](./policies/AmazonODBExascaleStorageVaultAdmin.json) |
 | AmazonODBExascaleVmClusterAdmin | /job-function/ | [v1](./policies/AmazonODBExascaleVmClusterAdmin.json) |
 | AmazonODBNetworkAdmin | /job-function/ | [v2](./policies/AmazonODBNetworkAdmin.json) |
-| Billing | /job-function/ | [v32](./policies/Billing.json) |
+| Billing | /job-function/ | [v33](./policies/Billing.json) |
 | DataScientist | /job-function/ | [v6](./policies/DataScientist.json) |
 | DatabaseAdministrator | /job-function/ | [v5](./policies/DatabaseAdministrator.json) |
 | NetworkAdministrator | /job-function/ | [v16](./policies/NetworkAdministrator.json) |
@@ -362,7 +362,7 @@
 | Ec2InstanceConnectEndpoint | /aws-service-role/ | [v2](./policies/Ec2InstanceConnectEndpoint.json) |
 | ElastiCacheServiceRolePolicy | /aws-service-role/ | [v4](./policies/ElastiCacheServiceRolePolicy.json) |
 | EndUserMessagingServiceRolePolicy | /aws-service-role/ | [v1](./policies/EndUserMessagingServiceRolePolicy.json) |
-| FMSServiceRolePolicy | /aws-service-role/ | [v37](./policies/FMSServiceRolePolicy.json) |
+| FMSServiceRolePolicy | /aws-service-role/ | [v38](./policies/FMSServiceRolePolicy.json) |
 | FSxDeleteServiceLinkedRoleAccess | /aws-service-role/ | [v1](./policies/FSxDeleteServiceLinkedRoleAccess.json) |
 | Health_OrganizationsServiceRolePolicy | /aws-service-role/ | [v4](./policies/Health_OrganizationsServiceRolePolicy.json) |
 | IVSRecordToS3 | /aws-service-role/ | [v1](./policies/IVSRecordToS3.json) |
@@ -460,7 +460,7 @@
 | AWSApplicationMigrationAgentPolicy_v2 | /service-role/ | [v1](./policies/AWSApplicationMigrationAgentPolicy_v2.json) |
 | AWSApplicationMigrationConversionServerPolicy | /service-role/ | [v1](./policies/AWSApplicationMigrationConversionServerPolicy.json) |
 | AWSApplicationMigrationEC2Access | / | [v10](./policies/AWSApplicationMigrationEC2Access.json) |
-| AWSApplicationMigrationFSxProxyPolicy | /service-role/ | [v3](./policies/AWSApplicationMigrationFSxProxyPolicy.json) |
+| AWSApplicationMigrationFSxProxyPolicy | /service-role/ | [v4](./policies/AWSApplicationMigrationFSxProxyPolicy.json) |
 | AWSApplicationMigrationFSxProxyVPCPolicy | /service-role/ | [v1](./policies/AWSApplicationMigrationFSxProxyVPCPolicy.json) |
 | AWSApplicationMigrationFullAccess | / | [v16](./policies/AWSApplicationMigrationFullAccess.json) |
 | AWSApplicationMigrationMGHAccess | /service-role/ | [v1](./policies/AWSApplicationMigrationMGHAccess.json) |
@@ -501,7 +501,7 @@
 | AWSBatchServiceRole | /service-role/ | [v14](./policies/AWSBatchServiceRole.json) |
 | AWSBillingConductorFullAccess | / | [v7](./policies/AWSBillingConductorFullAccess.json) |
 | AWSBillingConductorReadOnlyAccess | / | [v5](./policies/AWSBillingConductorReadOnlyAccess.json) |
-| AWSBillingReadOnlyAccess | / | [v30](./policies/AWSBillingReadOnlyAccess.json) |
+| AWSBillingReadOnlyAccess | / | [v31](./policies/AWSBillingReadOnlyAccess.json) |
 | AWSBudgetsActionsWithAWSResourceControlAccess | / | [v1](./policies/AWSBudgetsActionsWithAWSResourceControlAccess.json) |
 | AWSBudgetsActions_RolePolicyForResourceAdministrationWithSSM | / | [v2](./policies/AWSBudgetsActions_RolePolicyForResourceAdministrationWithSSM.json) |
 | AWSBudgetsReadOnlyAccess | / | [v2](./policies/AWSBudgetsReadOnlyAccess.json) |
@@ -956,7 +956,7 @@
 | AWSTransformRevenueAttributionPolicy | / | [v1](./policies/AWSTransformRevenueAttributionPolicy.json) |
 | AWSTransformSecretsManagerConnectorPolicy | / | [v1](./policies/AWSTransformSecretsManagerConnectorPolicy.json) |
 | AWSTransformSecurityAgentExecutorAccess | / | [v3](./policies/AWSTransformSecurityAgentExecutorAccess.json) |
-| AWSTransformServerMigrationAgentPolicy | / | [v4](./policies/AWSTransformServerMigrationAgentPolicy.json) |
+| AWSTransformServerMigrationAgentPolicy | / | [v5](./policies/AWSTransformServerMigrationAgentPolicy.json) |
 | AWSTrustedAdvisorPriorityFullAccess | / | [v1](./policies/AWSTrustedAdvisorPriorityFullAccess.json) |
 | AWSTrustedAdvisorPriorityReadOnlyAccess | / | [v1](./policies/AWSTrustedAdvisorPriorityReadOnlyAccess.json) |
 | AWSVendorInsightsAssessorFullAccess | / | [v2](./policies/AWSVendorInsightsAssessorFullAccess.json) |
