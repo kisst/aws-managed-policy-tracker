@@ -16,7 +16,7 @@
 | NetworkAdministrator | /job-function/ | [v16](./policies/NetworkAdministrator.json) |
 | SupportUser | /job-function/ | [v12](./policies/SupportUser.json) |
 | SystemAdministrator | /job-function/ | [v12](./policies/SystemAdministrator.json) |
-| ViewOnlyAccess | /job-function/ | [v49](./policies/ViewOnlyAccess.json) |
+| ViewOnlyAccess | /job-function/ | [v50](./policies/ViewOnlyAccess.json) |
 
 # AWS Service Role Policies
 
@@ -645,6 +645,7 @@
 | AWSElasticDisasterRecoveryReplicationServerPolicy | /service-role/ | [v3](./policies/AWSElasticDisasterRecoveryReplicationServerPolicy.json) |
 | AWSElasticDisasterRecoveryStagingAccountPolicy | /service-role/ | [v2](./policies/AWSElasticDisasterRecoveryStagingAccountPolicy.json) |
 | AWSElasticDisasterRecoveryStagingAccountPolicy_v2 | /service-role/ | [v3](./policies/AWSElasticDisasterRecoveryStagingAccountPolicy_v2.json) |
+| AWSElasticLoadBalancingProxyBasicRole | / | [v1](./policies/AWSElasticLoadBalancingProxyBasicRole.json) |
 | AWSElementalMediaConnectCreateBridge | / | [v1](./policies/AWSElementalMediaConnectCreateBridge.json) |
 | AWSElementalMediaConnectCreateFlow | / | [v1](./policies/AWSElementalMediaConnectCreateFlow.json) |
 | AWSElementalMediaConnectDeleteBridge | / | [v1](./policies/AWSElementalMediaConnectDeleteBridge.json) |
@@ -975,7 +976,7 @@
 | AWSXrayReadOnlyAccess | / | [v8](./policies/AWSXrayReadOnlyAccess.json) |
 | AWSXrayWriteOnlyAccess | / | [v2](./policies/AWSXrayWriteOnlyAccess.json) |
 | AWS_ConfigRole | /service-role/ | [v76](./policies/AWS_ConfigRole.json) |
-| AccountManagementFromVercel | / | [v5](./policies/AccountManagementFromVercel.json) |
+| AccountManagementFromVercel | / | [v6](./policies/AccountManagementFromVercel.json) |
 | AdministratorAccess | / | [v1](./policies/AdministratorAccess.json) |
 | AdministratorAccess-AWSElasticBeanstalk | / | [v11](./policies/AdministratorAccess-AWSElasticBeanstalk.json) |
 | AdministratorAccess-Amplify | / | [v12](./policies/AdministratorAccess-Amplify.json) |
@@ -1604,7 +1605,7 @@
 | ROSASharedVPCRoute53Policy | / | [v3](./policies/ROSASharedVPCRoute53Policy.json) |
 | ROSAWorkerInstancePolicy | /service-role/ | [v6](./policies/ROSAWorkerInstancePolicy.json) |
 | ReInventTicketApprovalAccess | / | [v1](./policies/ReInventTicketApprovalAccess.json) |
-| ReadOnlyAccess | / | [v192](./policies/ReadOnlyAccess.json) |
+| ReadOnlyAccess | / | [v193](./policies/ReadOnlyAccess.json) |
 | ResourceGroupsTaggingAPITagUntagSupportedResources | / | [v4](./policies/ResourceGroupsTaggingAPITagUntagSupportedResources.json) |
 | ResourceGroupsandTagEditorFullAccess | / | [v6](./policies/ResourceGroupsandTagEditorFullAccess.json) |
 | ResourceGroupsandTagEditorReadOnlyAccess | / | [v3](./policies/ResourceGroupsandTagEditorReadOnlyAccess.json) |
@@ -1640,7 +1641,7 @@
 | SecretsManagerReadWrite | / | [v6](./policies/SecretsManagerReadWrite.json) |
 | SecurityAgentWebAppAPIPolicy | /service-role/ | [v12](./policies/SecurityAgentWebAppAPIPolicy.json) |
 | SecurityAgentWebAppPolicy | / | [v3](./policies/SecurityAgentWebAppPolicy.json) |
-| SecurityAudit | / | [v95](./policies/SecurityAudit.json) |
+| SecurityAudit | / | [v96](./policies/SecurityAudit.json) |
 | ServerMigrationConnector | / | [v1](./policies/ServerMigrationConnector.json) |
 | ServerMigrationServiceConsoleFullAccess | / | [v2](./policies/ServerMigrationServiceConsoleFullAccess.json) |
 | ServerMigrationServiceLaunchRole | /service-role/ | [v4](./policies/ServerMigrationServiceLaunchRole.json) |
