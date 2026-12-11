@@ -877,6 +877,35 @@
             }
         },
         {
+            "Sid": "KmsDecryptForIdentityCenterCMK",
+            "Effect": "Allow",
+            "Action": "kms:Decrypt",
+            "Resource": "arn:aws:kms:*:*:key/*",
+            "Condition": {
+                "ForAnyValue:StringEquals": {
+                    "kms:EncryptionContextKeys": [
+                        "aws:sso:instance-arn"
+                    ]
+                },
+                "StringLike": {
+                    "kms:ViaService": "sso.*.amazonaws.com"
+                }
+            }
+        },
+        {
+            "Sid": "IdentityCenterRegionValidation",
+            "Effect": "Allow",
+            "Action": "sso:ListRegions",
+            "Resource": "arn:aws:sso:::instance/*",
+            "Condition": {
+                "ForAnyValue:StringEquals": {
+                    "aws:CalledVia": [
+                        "cloudwatch.amazonaws.com"
+                    ]
+                }
+            }
+        },
+        {
             "Sid": "SnsTopicDiscoveryForAlerts",
             "Effect": "Allow",
             "Action": "sns:ListTopics",
