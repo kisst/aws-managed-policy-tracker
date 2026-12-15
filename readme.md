@@ -154,7 +154,7 @@
 | AWSNotificationsContactAssociationsServiceLinkedRolePolicy | /aws-service-role/ | [v1](./policies/AWSNotificationsContactAssociationsServiceLinkedRolePolicy.json) |
 | AWSObservabilityAdminLogsCentralizationServiceRolePolicy | /aws-service-role/ | [v1](./policies/AWSObservabilityAdminLogsCentralizationServiceRolePolicy.json) |
 | AWSObservabilityAdminServiceRolePolicy | /aws-service-role/ | [v3](./policies/AWSObservabilityAdminServiceRolePolicy.json) |
-| AWSObservabilityAdminTelemetryEnablementServiceRolePolicy | /aws-service-role/ | [v18](./policies/AWSObservabilityAdminTelemetryEnablementServiceRolePolicy.json) |
+| AWSObservabilityAdminTelemetryEnablementServiceRolePolicy | /aws-service-role/ | [v19](./policies/AWSObservabilityAdminTelemetryEnablementServiceRolePolicy.json) |
 | AWSOrganizationsServiceTrustPolicy | /aws-service-role/ | [v3](./policies/AWSOrganizationsServiceTrustPolicy.json) |
 | AWSOutpostsServiceRolePolicy | /aws-service-role/ | [v2](./policies/AWSOutpostsServiceRolePolicy.json) |
 | AWSPCSServiceRolePolicy | /aws-service-role/ | [v11](./policies/AWSPCSServiceRolePolicy.json) |
@@ -1155,7 +1155,7 @@
 | AmazonElasticMapReduceReadOnlyAccess | / | [v3](./policies/AmazonElasticMapReduceReadOnlyAccess.json) |
 | AmazonElasticMapReduceRole | /service-role/ | [v10](./policies/AmazonElasticMapReduceRole.json) |
 | AmazonElasticMapReduceforAutoScalingRole | /service-role/ | [v1](./policies/AmazonElasticMapReduceforAutoScalingRole.json) |
-| AmazonElasticMapReduceforEC2Role | /service-role/ | [v3](./policies/AmazonElasticMapReduceforEC2Role.json) |
+| AmazonElasticMapReduceforEC2Role | /service-role/ | [v4](./policies/AmazonElasticMapReduceforEC2Role.json) |
 | AmazonElasticTranscoderRole | /service-role/ | [v2](./policies/AmazonElasticTranscoderRole.json) |
 | AmazonElasticTranscoder_FullAccess | / | [v2](./policies/AmazonElasticTranscoder_FullAccess.json) |
 | AmazonElasticTranscoder_JobsSubmitter | / | [v2](./policies/AmazonElasticTranscoder_JobsSubmitter.json) |
@@ -1631,7 +1631,7 @@
 | SageMakerStudioEMRServiceRolePolicy | /service-role/ | [v9](./policies/SageMakerStudioEMRServiceRolePolicy.json) |
 | SageMakerStudioFullAccess | / | [v15](./policies/SageMakerStudioFullAccess.json) |
 | SageMakerStudioProjectProvisioningRolePolicy | /service-role/ | [v86](./policies/SageMakerStudioProjectProvisioningRolePolicy.json) |
-| SageMakerStudioProjectRoleMachineLearningPolicy | / | [v48](./policies/SageMakerStudioProjectRoleMachineLearningPolicy.json) |
+| SageMakerStudioProjectRoleMachineLearningPolicy | / | [v49](./policies/SageMakerStudioProjectRoleMachineLearningPolicy.json) |
 | SageMakerStudioProjectUserRolePermissionsBoundary | / | [v19](./policies/SageMakerStudioProjectUserRolePermissionsBoundary.json) |
 | SageMakerStudioProjectUserRolePolicy | / | [v77](./policies/SageMakerStudioProjectUserRolePolicy.json) |
 | SageMakerStudioQueryExecutionRolePolicy | /service-role/ | [v6](./policies/SageMakerStudioQueryExecutionRolePolicy.json) |
