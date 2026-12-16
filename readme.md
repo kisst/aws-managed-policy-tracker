@@ -365,6 +365,7 @@
 | EndUserMessagingServiceRolePolicy | /aws-service-role/ | [v1](./policies/EndUserMessagingServiceRolePolicy.json) |
 | FMSServiceRolePolicy | /aws-service-role/ | [v38](./policies/FMSServiceRolePolicy.json) |
 | FSxDeleteServiceLinkedRoleAccess | /aws-service-role/ | [v1](./policies/FSxDeleteServiceLinkedRoleAccess.json) |
+| GlacierUsageMetricsServiceRolePolicy | /aws-service-role/ | [v1](./policies/GlacierUsageMetricsServiceRolePolicy.json) |
 | Health_OrganizationsServiceRolePolicy | /aws-service-role/ | [v4](./policies/Health_OrganizationsServiceRolePolicy.json) |
 | IVSRecordToS3 | /aws-service-role/ | [v1](./policies/IVSRecordToS3.json) |
 | KafkaConnectServiceRolePolicy | /aws-service-role/ | [v1](./policies/KafkaConnectServiceRolePolicy.json) |
