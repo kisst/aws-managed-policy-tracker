@@ -141,6 +141,7 @@
 | AWSMarketplacePurchaseOrdersServiceRolePolicy | /aws-service-role/ | [v1](./policies/AWSMarketplacePurchaseOrdersServiceRolePolicy.json) |
 | AWSMarketplaceResaleAuthorizationServiceRolePolicy | /aws-service-role/ | [v2](./policies/AWSMarketplaceResaleAuthorizationServiceRolePolicy.json) |
 | AWSMarketplaceStorefrontBuyerServiceRolePolicy | /aws-service-role/ | [v1](./policies/AWSMarketplaceStorefrontBuyerServiceRolePolicy.json) |
+| AWSMarketplaceStorefrontSellerServiceRolePolicy | /aws-service-role/ | [v1](./policies/AWSMarketplaceStorefrontSellerServiceRolePolicy.json) |
 | AWSMediaConnectServicePolicy | /aws-service-role/ | [v2](./policies/AWSMediaConnectServicePolicy.json) |
 | AWSMediaLiveAnywhereServiceRolePolicy | /aws-service-role/ | [v1](./policies/AWSMediaLiveAnywhereServiceRolePolicy.json) |
 | AWSMediaTailorServiceRolePolicy | /aws-service-role/ | [v1](./policies/AWSMediaTailorServiceRolePolicy.json) |
