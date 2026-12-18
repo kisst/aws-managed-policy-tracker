@@ -412,7 +412,7 @@
 
 | Policy Name | Path | Version |
 | --- | --- | --- |
-| AIDevOpsAgentAccessPolicy | / | [v18](./policies/AIDevOpsAgentAccessPolicy.json) |
+| AIDevOpsAgentAccessPolicy | / | [v19](./policies/AIDevOpsAgentAccessPolicy.json) |
 | AIDevOpsAgentActionsPolicy | / | [v3](./policies/AIDevOpsAgentActionsPolicy.json) |
 | AIDevOpsAgentFullAccess | / | [v7](./policies/AIDevOpsAgentFullAccess.json) |
 | AIDevOpsAgentReadOnlyAccess | / | [v2](./policies/AIDevOpsAgentReadOnlyAccess.json) |
@@ -1084,9 +1084,9 @@
 | AmazonDynamoDBFullAccess_v2 | / | [v3](./policies/AmazonDynamoDBFullAccess_v2.json) |
 | AmazonDynamoDBFullAccesswithDataPipeline | / | [v2](./policies/AmazonDynamoDBFullAccesswithDataPipeline.json) |
 | AmazonDynamoDBReadOnlyAccess | / | [v15](./policies/AmazonDynamoDBReadOnlyAccess.json) |
-| AmazonEBSCSIDriverEKSClusterScopedPolicy | / | [v2](./policies/AmazonEBSCSIDriverEKSClusterScopedPolicy.json) |
-| AmazonEBSCSIDriverPolicy | /service-role/ | [v15](./policies/AmazonEBSCSIDriverPolicy.json) |
-| AmazonEBSCSIDriverPolicyV2 | / | [v1](./policies/AmazonEBSCSIDriverPolicyV2.json) |
+| AmazonEBSCSIDriverEKSClusterScopedPolicy | / | [v3](./policies/AmazonEBSCSIDriverEKSClusterScopedPolicy.json) |
+| AmazonEBSCSIDriverPolicy | /service-role/ | [v16](./policies/AmazonEBSCSIDriverPolicy.json) |
+| AmazonEBSCSIDriverPolicyV2 | / | [v2](./policies/AmazonEBSCSIDriverPolicyV2.json) |
 | AmazonEC2ContainerRegistryFullAccess | / | [v4](./policies/AmazonEC2ContainerRegistryFullAccess.json) |
 | AmazonEC2ContainerRegistryPowerUser | / | [v4](./policies/AmazonEC2ContainerRegistryPowerUser.json) |
 | AmazonEC2ContainerRegistryPullOnly | / | [v2](./policies/AmazonEC2ContainerRegistryPullOnly.json) |
@@ -1098,7 +1098,7 @@
 | AmazonEC2FullAccess | / | [v5](./policies/AmazonEC2FullAccess.json) |
 | AmazonEC2ImageReferencesAccessPolicy | / | [v3](./policies/AmazonEC2ImageReferencesAccessPolicy.json) |
 | AmazonEC2ReadOnlyAccess | / | [v5](./policies/AmazonEC2ReadOnlyAccess.json) |
-| AmazonEC2RolePolicyForLaunchWizard | / | [v12](./policies/AmazonEC2RolePolicyForLaunchWizard.json) |
+| AmazonEC2RolePolicyForLaunchWizard | / | [v13](./policies/AmazonEC2RolePolicyForLaunchWizard.json) |
 | AmazonEC2RoleforAWSCodeDeploy | /service-role/ | [v2](./policies/AmazonEC2RoleforAWSCodeDeploy.json) |
 | AmazonEC2RoleforAWSCodeDeployLimited | /service-role/ | [v2](./policies/AmazonEC2RoleforAWSCodeDeployLimited.json) |
 | AmazonEC2RoleforDataPipelineRole | /service-role/ | [v3](./policies/AmazonEC2RoleforDataPipelineRole.json) |
