@@ -635,7 +635,7 @@
 | AWSElasticDisasterRecoveryAgentInstallationPolicy | / | [v6](./policies/AWSElasticDisasterRecoveryAgentInstallationPolicy.json) |
 | AWSElasticDisasterRecoveryAgentPolicy | /service-role/ | [v3](./policies/AWSElasticDisasterRecoveryAgentPolicy.json) |
 | AWSElasticDisasterRecoveryConsoleFullAccess | / | [v8](./policies/AWSElasticDisasterRecoveryConsoleFullAccess.json) |
-| AWSElasticDisasterRecoveryConsoleFullAccess_v2 | / | [v10](./policies/AWSElasticDisasterRecoveryConsoleFullAccess_v2.json) |
+| AWSElasticDisasterRecoveryConsoleFullAccess_v2 | / | [v11](./policies/AWSElasticDisasterRecoveryConsoleFullAccess_v2.json) |
 | AWSElasticDisasterRecoveryConversionServerPolicy | /service-role/ | [v2](./policies/AWSElasticDisasterRecoveryConversionServerPolicy.json) |
 | AWSElasticDisasterRecoveryCrossAccountReplicationPolicy | /service-role/ | [v2](./policies/AWSElasticDisasterRecoveryCrossAccountReplicationPolicy.json) |
 | AWSElasticDisasterRecoveryEc2InstancePolicy | /service-role/ | [v6](./policies/AWSElasticDisasterRecoveryEc2InstancePolicy.json) |
@@ -1364,7 +1364,7 @@
 | AmazonSSMManagedInstanceCore | / | [v2](./policies/AmazonSSMManagedInstanceCore.json) |
 | AmazonSSMPatchAssociation | / | [v1](./policies/AmazonSSMPatchAssociation.json) |
 | AmazonSSMReadOnlyAccess | / | [v1](./policies/AmazonSSMReadOnlyAccess.json) |
-| AmazonSageMakerAICoreAccess | / | [v1](./policies/AmazonSageMakerAICoreAccess.json) |
+| AmazonSageMakerAICoreAccess | / | [v2](./policies/AmazonSageMakerAICoreAccess.json) |
 | AmazonSageMakerAIDataPreparationAccess | / | [v1](./policies/AmazonSageMakerAIDataPreparationAccess.json) |
 | AmazonSageMakerAIKnowledgeBaseEvaluationAccess | / | [v1](./policies/AmazonSageMakerAIKnowledgeBaseEvaluationAccess.json) |
 | AmazonSageMakerAIModelDeploymentAndCustomizationAccess | / | [v1](./policies/AmazonSageMakerAIModelDeploymentAndCustomizationAccess.json) |
@@ -1383,7 +1383,7 @@
 | AmazonSageMakerClusterInstanceRolePolicy | / | [v3](./policies/AmazonSageMakerClusterInstanceRolePolicy.json) |
 | AmazonSageMakerEdgeDeviceFleetPolicy | /service-role/ | [v1](./policies/AmazonSageMakerEdgeDeviceFleetPolicy.json) |
 | AmazonSageMakerFeatureStoreAccess | / | [v3](./policies/AmazonSageMakerFeatureStoreAccess.json) |
-| AmazonSageMakerFullAccess | / | [v29](./policies/AmazonSageMakerFullAccess.json) |
+| AmazonSageMakerFullAccess | / | [v30](./policies/AmazonSageMakerFullAccess.json) |
 | AmazonSageMakerGeospatialExecutionRole | /service-role/ | [v2](./policies/AmazonSageMakerGeospatialExecutionRole.json) |
 | AmazonSageMakerGeospatialFullAccess | /service-role/ | [v1](./policies/AmazonSageMakerGeospatialFullAccess.json) |
 | AmazonSageMakerGlobalInferenceGatewayExecutionAccess | / | [v1](./policies/AmazonSageMakerGlobalInferenceGatewayExecutionAccess.json) |
