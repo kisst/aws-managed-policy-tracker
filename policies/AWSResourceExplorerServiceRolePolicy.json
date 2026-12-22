@@ -765,7 +765,10 @@
                 "servicecatalog:DescribeRecord",
                 "servicecatalog:ScanProvisionedProducts",
                 "servicediscovery:GetServiceAttributes",
-                "uxc:GetAccountCustomizations"
+                "uxc:GetAccountCustomizations",
+                "kinesisanalytics:DescribeSnapshot",
+                "kinesisanalytics:ListSnapshots",
+                "s3vectors:GetVectorBucketLogging"
             ],
             "Resource": "*"
         },
@@ -800,7 +803,21 @@
                 "arn:aws:apigateway:*::/apis/*/routes/*",
                 "arn:aws:apigateway:*::/apis/*/stages/*",
                 "arn:aws:apigateway:*::/apis/*/integrations",
-                "arn:aws:apigateway:*::/apis/*/integrations/*"
+                "arn:aws:apigateway:*::/apis/*/integrations/*",
+                "arn:aws:apigateway:*::/account",
+                "arn:aws:apigateway:*::/domainnames",
+                "arn:aws:apigateway:*::/domainnames/*",
+                "arn:aws:apigateway:*::/clientcertificates",
+                "arn:aws:apigateway:*::/clientcertificates/*",
+                "arn:aws:apigateway:*::/restapis/*/resources/*/methods/*/integration",
+                "arn:aws:apigateway:*::/usageplans",
+                "arn:aws:apigateway:*::/usageplans/*",
+                "arn:aws:apigateway:*::/v2/apis/*/routes",
+                "arn:aws:apigateway:*::/v2/apis/*/routes/*",
+                "arn:aws:apigateway:*::/v2/apis",
+                "arn:aws:apigateway:*::/v2/apis/*",
+                "arn:aws:apigateway:*::/v2/apis/*/integrations",
+                "arn:aws:apigateway:*::/v2/apis/*/integrations/*"
             ]
         },
         {
