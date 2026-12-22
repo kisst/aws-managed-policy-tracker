@@ -275,7 +275,7 @@
 | AmazonFSxServiceRolePolicy | /aws-service-role/ | [v8](./policies/AmazonFSxServiceRolePolicy.json) |
 | AmazonGrafanaServiceLinkedRolePolicy | /aws-service-role/ | [v1](./policies/AmazonGrafanaServiceLinkedRolePolicy.json) |
 | AmazonGuardDutyMalwareProtectionServiceRolePolicy | /aws-service-role/ | [v2](./policies/AmazonGuardDutyMalwareProtectionServiceRolePolicy.json) |
-| AmazonGuardDutyServiceRolePolicy | /aws-service-role/ | [v13](./policies/AmazonGuardDutyServiceRolePolicy.json) |
+| AmazonGuardDutyServiceRolePolicy | /aws-service-role/ | [v14](./policies/AmazonGuardDutyServiceRolePolicy.json) |
 | AmazonHoneycodeServiceRolePolicy | /aws-service-role/ | [v1](./policies/AmazonHoneycodeServiceRolePolicy.json) |
 | AmazonInspector2AgentlessServiceRolePolicy | /aws-service-role/ | [v2](./policies/AmazonInspector2AgentlessServiceRolePolicy.json) |
 | AmazonInspector2AmiScanServiceRolePolicy | /aws-service-role/ | [v1](./policies/AmazonInspector2AmiScanServiceRolePolicy.json) |
