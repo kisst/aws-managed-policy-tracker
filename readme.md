@@ -77,6 +77,7 @@
 | AWSContinuumCollectorServiceRolePolicy | /aws-service-role/ | [v1](./policies/AWSContinuumCollectorServiceRolePolicy.json) |
 | AWSContinuumConfigurationsServiceRolePolicy | /aws-service-role/ | [v1](./policies/AWSContinuumConfigurationsServiceRolePolicy.json) |
 | AWSContinuumForAgentsServiceRolePolicy | /aws-service-role/ | [v1](./policies/AWSContinuumForAgentsServiceRolePolicy.json) |
+| AWSContinuumIntegrationsServiceRolePolicy | /aws-service-role/ | [v1](./policies/AWSContinuumIntegrationsServiceRolePolicy.json) |
 | AWSControlTowerAccountServiceRolePolicy | /aws-service-role/ | [v11](./policies/AWSControlTowerAccountServiceRolePolicy.json) |
 | AWSDMSFleetAdvisorServiceRolePolicy | /aws-service-role/ | [v1](./policies/AWSDMSFleetAdvisorServiceRolePolicy.json) |
 | AWSDMSServerlessServiceRolePolicy | /aws-service-role/ | [v10](./policies/AWSDMSServerlessServiceRolePolicy.json) |
@@ -564,10 +565,10 @@
 | AWSCodePipeline_ReadOnlyAccess | / | [v1](./policies/AWSCodePipeline_ReadOnlyAccess.json) |
 | AWSCodeStarFullAccess | / | [v3](./policies/AWSCodeStarFullAccess.json) |
 | AWSCodeStarServiceRole | /service-role/ | [v12](./policies/AWSCodeStarServiceRole.json) |
-| AWSCompromisedKeyQuarantine | / | [v1](./policies/AWSCompromisedKeyQuarantine.json) |
-| AWSCompromisedKeyQuarantineV2 | / | [v5](./policies/AWSCompromisedKeyQuarantineV2.json) |
-| AWSCompromisedKeyQuarantineV3 | / | [v4](./policies/AWSCompromisedKeyQuarantineV3.json) |
-| AWSCompromisedKeyQuarantineV4 | / | [v3](./policies/AWSCompromisedKeyQuarantineV4.json) |
+| AWSCompromisedKeyQuarantine | / | [v2](./policies/AWSCompromisedKeyQuarantine.json) |
+| AWSCompromisedKeyQuarantineV2 | / | [v6](./policies/AWSCompromisedKeyQuarantineV2.json) |
+| AWSCompromisedKeyQuarantineV3 | / | [v5](./policies/AWSCompromisedKeyQuarantineV3.json) |
+| AWSCompromisedKeyQuarantineV4 | / | [v4](./policies/AWSCompromisedKeyQuarantineV4.json) |
 | AWSConfigRoleForOrganizations | /service-role/ | [v2](./policies/AWSConfigRoleForOrganizations.json) |
 | AWSConfigRulesExecutionRole | /service-role/ | [v3](./policies/AWSConfigRulesExecutionRole.json) |
 | AWSConfigUserAccess | / | [v4](./policies/AWSConfigUserAccess.json) |
@@ -1122,7 +1123,7 @@
 | AmazonEKSComputePolicy | / | [v7](./policies/AmazonEKSComputePolicy.json) |
 | AmazonEKSDashboardConsoleReadOnly | / | [v3](./policies/AmazonEKSDashboardConsoleReadOnly.json) |
 | AmazonEKSFargatePodExecutionRolePolicy | / | [v1](./policies/AmazonEKSFargatePodExecutionRolePolicy.json) |
-| AmazonEKSLoadBalancingPolicy | / | [v10](./policies/AmazonEKSLoadBalancingPolicy.json) |
+| AmazonEKSLoadBalancingPolicy | / | [v11](./policies/AmazonEKSLoadBalancingPolicy.json) |
 | AmazonEKSLocalOutpostClusterPolicy | / | [v4](./policies/AmazonEKSLocalOutpostClusterPolicy.json) |
 | AmazonEKSMCPReadOnlyAccess | / | [v3](./policies/AmazonEKSMCPReadOnlyAccess.json) |
 | AmazonEKSNetworkingPolicy | / | [v3](./policies/AmazonEKSNetworkingPolicy.json) |
