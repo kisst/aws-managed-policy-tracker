@@ -87,6 +87,12 @@
                     ]
                 }
             }
+        },
+        {
+            "Sid": "EmrEksCert",
+            "Effect": "Allow",
+            "Action": "emr-containers:CreateCertificate",
+            "Resource": "*"
         }
     ]
 }
