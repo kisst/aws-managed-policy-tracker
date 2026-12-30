@@ -37,7 +37,8 @@
                 "dsql:UpdateStream",
                 "dsql:AllowVendedLogDeliveryForResource",
                 "dsql:CreateClusterFromSource",
-                "dsql:UpdateClusterRecoveryConfiguration"
+                "dsql:UpdateClusterRecoveryConfiguration",
+                "dsql:UpdateClusterVersions"
             ],
             "Resource": "*"
         },
